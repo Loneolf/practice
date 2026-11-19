@@ -1,11 +1,12 @@
 import ansiEscapes from 'ansi-escapes';
-import { Key, Prompt } from "./Prompt.js";
+import { Key, Prompt } from "./basePrompt.js";
 import chalk from 'chalk';
 
 export interface TextPromptOptions  {
     type: 'text'
     name: string
     message: string
+    tips?: string
 }
 
 function isNonPrintableChar(char: string) {
@@ -51,8 +52,8 @@ export class TextPrompt extends Prompt {
 
         this.out.write(ansiEscapes.cursorDown(1) + ansiEscapes.cursorTo(0))
 
-        if(this.value === '') {
-            this.out.write(chalk.red('请输入名字'))
+        if(this.value === '' && this.options.tips) {
+            this.out.write(chalk.red(this.options.tips))
         } else {
             this.out.write(ansiEscapes.eraseLine)
         }
