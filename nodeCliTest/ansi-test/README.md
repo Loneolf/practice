@@ -21,11 +21,12 @@
 ## 运行
 
 ```bash
-npm install
-node index.js
-node index2.js
-node index3.js
-node index4.js
+# 仓库根目录执行
+pnpm install
+node ansi-test/index.js
+node ansi-test/index2.js
+node ansi-test/index3.js
+node ansi-test/index4.js
 ```
 
 ## 关键概念

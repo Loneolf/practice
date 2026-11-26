@@ -30,14 +30,17 @@ cli-progress-test/
 ## 运行
 
 ```bash
-npm install
-npx tsx src/index.ts
-npx tsx src/index2.ts
-npx tsx test1.ts
-npx tsx test2.ts
+# 仓库根目录执行
+pnpm install
+# 开发模式：tsx watch 直接运行 src/index.ts，并监听 src 下所有 ts 文件，保存即重启
+pnpm --filter cli-progress-test dev
+# 运行其他示例
+pnpm --filter cli-progress-test exec tsx src/index2.ts
+pnpm --filter cli-progress-test exec tsx test1.ts
+pnpm --filter cli-progress-test exec tsx test2.ts
 # 下载示例会写入 ./chromium.zip
-npx tsx src/donwload.ts
-npx tsx src/donwload2.ts
+pnpm --filter cli-progress-test exec tsx src/donwload.ts
+pnpm --filter cli-progress-test exec tsx src/donwload2.ts
 ```
 
 ## 手写进度条原理（`processBar.ts`）

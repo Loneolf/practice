@@ -28,15 +28,16 @@ my-create/
 ## 使用方式
 
 ```bash
-npm install
-# 交互式创建（依次输入项目名、选择框架与变体）
-npx tsx src/index.ts
-# 指定目录名
-npx tsx src/index.ts my-app
+# 仓库根目录执行
+pnpm install
+# 交互式创建（tsx watch，监听 src 下所有 ts 文件，保存即重启）
+pnpm --filter my-create dev
+# 指定目录名（生成目录位于当前工作目录下）
+pnpm --filter my-create exec tsx src/index.ts my-app
 # 指定模板（跳过框架选择）
-npx tsx src/index.ts my-app --template vue-ts
+pnpm --filter my-create exec tsx src/index.ts my-app --template vue-ts
 # 查看帮助
-npx tsx src/index.ts --help
+pnpm --filter my-create exec tsx src/index.ts --help
 ```
 
 ## 工作流程（`src/index.ts`）

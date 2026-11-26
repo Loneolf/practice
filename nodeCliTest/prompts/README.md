@@ -26,11 +26,12 @@ prompts/
 ## 运行
 
 ```bash
-npm install
-# prompts 库全类型示例
-npx tsx src/index.ts
+# 仓库根目录执行
+pnpm install
+# prompts 库全类型示例（tsx watch，监听 src 下所有 ts 文件，保存即重启）
+pnpm --filter prompts dev
 # 键盘事件监听入门
-npx tsx src/test.ts
+pnpm --filter prompts exec tsx src/test.ts
 ```
 
 ## `prompts` 支持的提示类型（`index.ts`）

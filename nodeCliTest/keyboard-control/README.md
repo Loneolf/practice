@@ -26,11 +26,12 @@ keyboard-control/
 ## 运行
 
 ```bash
-npm install
-# 键盘事件监听入门
-npx tsx src/index.ts
+# 仓库根目录执行
+pnpm install
+# 键盘事件监听入门（tsx watch，监听 src 下所有 ts 文件，保存即重启）
+pnpm --filter keyboard-control dev
 # 可滚动列表交互（方向键选择，Ctrl+C 退出）
-npx tsx src/listTest.ts
+pnpm --filter keyboard-control exec tsx src/listTest.ts
 ```
 
 ## 核心实现（`scrollList.ts`）
