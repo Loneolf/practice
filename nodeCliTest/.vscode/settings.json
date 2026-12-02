@@ -1,0 +1,11 @@
+{
+  // 显示 node_modules：资源管理器与全局搜索都不再排除
+  "files.exclude": {
+    "**/node_modules": false
+  },
+  "search.exclude": {
+    "**/node_modules": false
+  },
+  // 若开启了“按 .gitignore 隐藏文件”，一并关闭（node_modules 已在 .gitignore 中）
+  "explorer.excludeGitIgnore": false
+}

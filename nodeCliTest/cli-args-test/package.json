@@ -1,0 +1,19 @@
+{
+  "name": "cli-args-test",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "ISC",
+  "scripts": {
+    "dev": "npx tsc -w",
+    "build": "npx tsc -p tsconfig.json",
+    "typecheck": "npx tsc -p tsconfig.json --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "minimist": "catalog:"
+  },
+  "devDependencies": {
+    "@types/minimist": "catalog:"
+  }
+}
